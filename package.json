@@ -1,0 +1,27 @@
+{
+  "name": "riichi-rank-system",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build",
+    "cloudflare:create": "wrangler pages project create riichi-rank-system --production-branch main",
+    "deploy:cloudflare": "npm run build && wrangler pages deploy dist --project-name riichi-rank-system --branch main",
+    "preview": "vite preview --host 127.0.0.1"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.4",
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^6.0.3",
+    "typescript": "^5.6.3",
+    "vite": "^8.1.0",
+    "wrangler": "^4.105.0"
+  }
+}
